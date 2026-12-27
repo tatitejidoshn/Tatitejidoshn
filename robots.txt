@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://tatitejidoshn.github.io/Tatitejidoshn/sitemap.xml
